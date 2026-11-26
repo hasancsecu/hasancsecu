@@ -125,10 +125,10 @@
 | :--- | :--- | :--- | :--- |
 | **PQcal OMS (Bangladesh)** | Angular (Signals & Zoneless), AG-Grid, TradingView, Node.js, WebSockets | High-performance order execution tickets, streaming order books, and depth charts. Sliced change detection latency overhead by ~40%. | [Live Platform](https://pqcal.dohasecurities.com.bd/) |
 | **PQcal Global** | Angular, PrimeNG, AI Intelligence, LLMs, Node.js, WebSockets | US equity market intelligence, dynamic sentiment scanners, and high-frequency real-time market data streaming. | [Website](https://pqcal.com/) |
-| **Tayyib Foods** | Next.js (App Router), PostgreSQL, Prisma ORM, Tailwind CSS, JWT & OTP | Full-stack e-commerce with dynamic cart, district-based shipping calculations, passwordless customer checkout, and admin order control center. | [Live Site](https://www.tayyib-foods.com/) · [Repo](https://github.com/hasancsecu/tayyib-foods) |
 | **Muslim Bangla** | Node.js, Nest.js, MySQL, Redis, Next.js, Payment Gateways | Large-scale Islamic ecosystem serving **5M+ downloads** across mobile and web platforms. 150k+ resolved scholar consultations. | [Website](https://www.muslimbangla.com/) |
 | **Multiplayer Quiz Engine** | Node.js, Nest.js, MySQL, Redis, Socket.io | High-concurrency competitive multiplayer quiz engine with timed challenges, dynamic leaderboards, and zero-downtime Redis caching. | [App Link](https://play.google.com/store/apps/details?id=com.tos.namajtime) |
 | **MATIS** | Angular, NgRx, PrimeNG, Canvas API, REST APIs | Multispectral art authentication visualization modules aiding computer vision models in pigment analysis and artifact verification. | [Website](https://matis.art/) |
+| **Tayyib Foods** | Next.js (App Router), PostgreSQL, Prisma ORM, Tailwind CSS, JWT & OTP | Full-stack e-commerce with dynamic cart, district-based shipping calculations, passwordless customer checkout, and admin order control center. | [Live Site](https://www.tayyib-foods.com/) · [Repo](https://github.com/hasancsecu/tayyib-foods) |
 
 ---
 
